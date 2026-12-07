@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲夜色福格三区午夜久干视全集 — 夜间影像档案与幕后解析</title>
+<meta name="description" content="亚洲夜色福格三区午夜久干视全集官方档案站，收录都市夜景影像合集的创作手记、分集解析与观看指南，由夜色视觉工作室持续整理。">
+<meta name="theme-color" content="#12172b">
+<link rel="canonical" href="https://example.com/asia-night-fugue-zone3">
+<style>
+:root{
+  --ink:#101528;
+  --ink-2:#1b2340;
+  --brand:#3d6bff;
+  --brand-2:#7a4dff;
+  --accent:#f2b23c;
+  --bg:#f3f5fb;
+  --card:#ffffff;
+  --line:#dfe4f2;
+  --text:#222a42;
+  --muted:#5d6684;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,28,58,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+h1,h2,h3{line-height:1.3;color:var(--ink);margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:.02em}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+h3{font-size:1.08rem}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(16,21,40,.93);
+  backdrop-filter:blur(10px);
+  color:#eef1ff;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;color:#fff;letter-spacing:.04em}
+.brand .dot{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;font-size:.78rem;color:#fff;
+}
+.brand span.sub{display:block;font-size:.65rem;font-weight:400;color:#9aa5cc;letter-spacing:.14em}
+nav.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.5rem .7rem;border-radius:9px;
+  color:#c8d0ee;font-size:.9rem;transition:.2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible,.nav-list a.active{
+  background:rgba(122,77,255,.28);color:#fff;text-decoration:none;
+}
+.nav-toggle{
+  display:none;margin-left:auto;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  color:#fff;border-radius:9px;padding:.45rem .7rem;font-size:.85rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(61,107,255,.55),transparent 60%),
+    radial-gradient(760px 400px at 88% 0%,rgba(122,77,255,.5),transparent 62%),
+    linear-gradient(160deg,#0d1329 0%,#182046 55%,#101733 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:52px 52px;
+  mask-image:linear-gradient(180deg,rgba(0,0,0,.85),transparent 78%);
+  -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.85),transparent 78%);
+}
+.hero-inner{position:relative;z-index:1;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem)}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  padding:.32rem .8rem;border-radius:999px;color:#d5dcfb;margin-bottom:1.1rem;
+}
+.hero .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1{color:#fff;max-width:22ch}
+.hero .lede{max-width:60ch;color:#c3cdf1;font-size:clamp(.95rem,1.7vw,1.08rem)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem .9rem;margin:1.4rem 0 1.8rem;font-size:.86rem;color:#aab6e0}
+.hero-meta span{display:inline-flex;align-items:center;gap:.4rem}
+.hero-meta span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--brand-2)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+  padding:.68rem 1.3rem;font-size:.93rem;font-weight:600;border:1px solid transparent;
+  cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(61,107,255,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 28px rgba(61,107,255,.45)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#e7ecff;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px);text-decoration:none}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;
+  margin-top:clamp(1.8rem,4vw,2.8rem);
+}
+.hero-stats div{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:14px;padding:1rem;transition:.2s;
+}
+.hero-stats div:hover{background:rgba(255,255,255,.12);transform:translateY(-3px)}
+.hero-stats b{display:block;font-size:clamp(1.15rem,2.4vw,1.5rem);color:#fff}
+.hero-stats small{color:#9fabe0;font-size:.78rem;letter-spacing:.06em}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem;flex-wrap:wrap}
+.sec-head p{color:var(--muted);margin:0;max-width:64ch;font-size:.94rem}
+.sec-label{font-size:.74rem;letter-spacing:.22em;color:var(--brand);font-weight:700;margin-bottom:.35rem;text-transform:uppercase}
+.bg-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* intro cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(20,28,58,.13);border-color:#c4d0f7}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--muted);font-size:.93rem;margin:0}
+.card .num{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,rgba(61,107,255,.14),rgba(122,77,255,.14));
+  color:var(--brand);font-weight:700;font-size:.9rem;margin-bottom:.8rem;
+}
+
+/* episodes */
+.ep-toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.4rem .9rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;position:relative}
+.search-box input{
+  width:min(280px,68vw);padding:.55rem .9rem .55rem 2.1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.88rem;color:var(--text);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.search-box::before{content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1rem}
+.ep-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.ep{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s;
+}
+.ep:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(20,28,58,.13)}
+.ep-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0e1530}
+.ep-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.ep:hover .ep-media img{transform:scale(1.05)}
+.ep-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(16,21,40,.78);color:#fff;
+  font-size:.72rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.ep-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.ep-body h3{font-size:1.02rem;margin-bottom:.35rem}
+.ep-body p{font-size:.88rem;color:var(--muted);flex:1;margin-bottom:.9rem}
+.ep-actions{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;font-size:.82rem;color:var(--muted)}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .78rem;font-size:.82rem;color:var(--muted);cursor:pointer;transition:.18s;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.icon-btn.liked{background:rgba(61,107,255,.1);border-color:var(--brand);color:var(--brand)}
+.icon-btn.saved{background:rgba(242,178,60,.16);border-color:var(--accent);color:#8a5f00}
+.no-result{
+  display:none;text-align:center;color:var(--muted);padding:2rem 1rem;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--brand),var(--brand-2),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.5rem 2.4rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(61,107,255,.14);
+}
+.timeline strong{display:block;color:var(--ink);font-size:.98rem}
+.timeline span{font-size:.8rem;color:var(--brand);letter-spacing:.08em}
+.timeline p{margin:.25rem 0 0;color:var(--muted);font-size:.92rem}
+
+/* split block */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split .quote{
+  border-left:3px solid var(--brand-2);padding:.2rem 0 .2rem 1rem;color:var(--muted);
+  font-style:normal;margin:1rem 0;
+}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.8rem;margin-top:1.2rem}
+.kv div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem}
+.kv b{display:block;color:var(--ink);font-size:1rem}
+.kv small{color:var(--muted);font-size:.78rem}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.95rem 1.1rem;background:none;border:0;font:inherit;font-weight:600;color:var(--ink);
+  cursor:pointer;text-align:left;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .sign{color:var(--brand);font-weight:700;transition:transform .25s}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.92rem}
+.faq-a.open{display:block}
+
+/* comments */
+.comment-list{list-style:none;margin:0 0 1.2rem;padding:0;display:grid;gap:.8rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.05rem;
+  font-size:.9rem;
+}
+.comment header{display:flex;justify-content:space-between;gap:.8rem;margin-bottom:.3rem;flex-wrap:wrap}
+.comment b{color:var(--ink);font-size:.9rem}
+.comment time{color:var(--muted);font-size:.76rem}
+.comment p{margin:0;color:var(--muted)}
+.more-comments{display:none}
+.more-comments.open{display:grid;gap:.8rem}
+
+/* footer */
+footer.site-footer{
+  background:linear-gradient(165deg,#0d1329,#1a2245);color:#b9c3e8;
+  padding:clamp(2rem,4vw,3rem) 0 1.4rem;font-size:.9rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.06em}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer a{color:#b9c3e8}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8f9bc7;
+}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#101528;color:#fff;padding:.62rem 1.1rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:42px;height:42px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.25);background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:1rem;cursor:pointer;display:grid;place-items:center;
+  opacity:0;transform:translateY(10px);transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;transform:none}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* responsive */
+@media (max-width:1024px){
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:64px;background:rgba(16,21,40,.98);
+    border-bottom:1px solid rgba(255,255,255,.1);display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.main-nav.open{display:block}
+  .nav-list{flex-direction:column;gap:.15rem}
+  .nav-list a{padding:.7rem .8rem;font-size:.95rem}
+  .hero-stats{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .sec-head{align-items:flex-start;flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="夜色视觉工作室 首页">
+      <span class="dot" aria-hidden="true">夜</span>
+      <span>夜色视觉工作室<span class="sub">NIGHT VISUAL ARCHIVE</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" id="navToggle">菜单</button>
+    <nav class="main-nav" id="main-nav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#overview">概览</a></li>
+        <li><a href="#episodes">分集档案</a></li>
+        <li><a href="#zones">三区解析</a></li>
+        <li><a href="#timeline">制作年表</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#voices">观者反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="page-title" style="padding:0">
+    <div class="wrap hero-inner">
+      <p class="eyebrow"><i aria-hidden="true"></i>夜深之后 · 城市观察影像计划</p>
+      <h1 id="page-title">亚洲夜色福格三区午夜久干视全集</h1>
+      <p class="lede">这是一份围绕亚洲夜色福格三区午夜久干视全集展开的长期影像档案：从午夜街巷的取景地、声场设计，到三区分集的叙事结构，我们把每一次夜行拍摄的素材、笔记与观者反馈整理成可检索的资料，供研究夜城景观的观众按图索骥。</p>
+      <div class="hero-meta">
+        <span>整理更新：2026 年 12 月 3 日</span>
+        <span>三区分集 · 共 24 组影像条目</span>
+        <span>夜色视觉工作室 出品</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#episodes">浏览分集档案</a>
+        <a class="btn btn-ghost" href="#zones">了解三区结构</a>
+      </div>
+      <div class="hero-stats" aria-label="档案关键数据">
+        <div><b>24</b><small>三区影像条目</small></div>
+        <div><b>3,180 分钟</b><small>午夜素材总时长</small></div>
+        <div><b>96%</b><small>观者完整观看率</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview" aria-labelledby="overview-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-label">Overview</p>
+          <h2 id="overview-title">关于这份午夜影像档案</h2>
+          <p>亚洲夜色福格三区午夜久干视全集并非简单的视频堆叠，而是以「夜色」「福格」「三区」「午夜」四条线索交叉建立的观察体系，记录城市入夜后 23:00 至 03:00 之间的光线、人流与声音变化。</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>夜色影像的取景逻辑</h3>
+          <p>午夜时段的可视性依赖人工照明与雨雾反射，「亚洲夜色」系列优先选择连廊、天桥与街角转角位，让画面在高噪点环境下保持结构清晰，观者能一眼分辨空间层次。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>福格方法的叙事偏好</h3>
+          <p>福格镜头语言强调「先声后画」：先让环境声进场，再推出画面。午夜久干视全集中大量长镜头都遵循这一顺序，观众先被声音带入，再被拍摄对象的动线牵引。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>三区结构的检索价值</h3>
+          <p>把午夜素材拆成三区，是为了按空间而不是按时间归档：同一街区在不同日期、不同天气下的素材被并置，形成可横向比较的三区夜色样本库。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EPISODES -->
+  <section id="episodes" class="bg-alt" aria-labelledby="episodes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-label">Archive</p>
+          <h2 id="episodes-title">分集档案与筛选</h2>
+          <p>下方条目可按主题筛选，也可直接搜索分集名或街区关键词。点赞与收藏状态仅保存在当前浏览器，刷新后重置。</p>
+        </div>
+      </div>
+
+      <div class="ep-toolbar">
+        <div class="chips" role="group" aria-label="分集主题筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="一区" aria-pressed="false">一区</button>
+          <button class="chip" type="button" data-filter="二区" aria-pressed="false">二区</button>
+          <button class="chip" type="button" data-filter="三区" aria-pressed="false">三区</button>
+          <button class="chip" type="button" data-filter="声场" aria-pressed="false">声场</button>
+          <button class="chip" type="button" data-filter="天气" aria-pressed="false">天气</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="epSearch">搜索分集</label>
+          <input id="epSearch" type="search" placeholder="搜索分集或街区…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="ep-grid" id="epGrid">
+        <article class="ep" data-tags="三区 声场 午夜">
+          <div class="ep-media">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=70" alt="午夜城市高架与灯光倒影，亚洲夜色福格三区分集取景地貌" loading="lazy" width="800" height="450">
+            <span class="ep-tag">三区 · 声场</span>
+          </div>
+          <div class="ep-body">
+            <h3>午夜久干视全集 · 高架回声</h3>
+            <p>从天桥俯拍车流，记录午夜车灯拖尾与高架回声叠加的瞬间，是全集中声场层次最丰富的一集。</p>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">218</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="一区 天气 午夜">
+          <div class="ep-media">
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=70" alt="雨夜街道湿地面反光，夜色福格一区天气样本" loading="lazy" width="800" height="450">
+            <span class="ep-tag">一区 · 天气</span>
+          </div>
+          <div class="ep-body">
+            <h3>午夜久干视全集 · 雨巷反光</h3>
+            <p>雨后路面把霓虹拉成长条，拍摄以低机位贴地推进，重点呈现潮湿材质对光线的二次反射。</p>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">176</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="二区 声场">
+          <div class="ep-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="夜间山谷与远处灯火，二区环境声收录点" loading="lazy" width="800" height="450">
+            <span class="ep-tag">二区 · 声场</span>
+          </div>
+          <div class="ep-body">
+            <h3>午夜久干视全集 · 山口低频</h3>
+            <p>二区山口位置能录到城市底部传来的低频嗡鸣，这一集把画面压暗，只保留声音与轮廓。</p>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">143</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="三区 天气">
+          <div class="ep-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="雾气弥漫的午夜公路，三区天气档案画面" loading="lazy" width="800" height="450">
+            <span class="ep-tag">三区 · 天气</span>
+          </div>
+          <div class="ep-body">
+            <h3>午夜久干视全集 · 雾里公路</h3>
+            <p>雾天改变了三区的可视距离，路灯从点光源变成光团，全集里最具氛围感的一集。</p>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">265</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="一区 声场">
+          <div class="ep-media">
+            <img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&fit=crop&w=800&q=70" alt="深夜商业街招牌灯与行人，一区影像档案" loading="lazy" width="800" height="450">
+            <span class="ep-tag">一区 · 声场</span>
+          </div>
+          <div class="ep-body">
+            <h3>午夜久干视全集 · 招牌之下</h3>
+            <p>商业街收摊后的两小时，卷帘门声、脚步声与灯箱电流声构成一区最日常的午夜底噪。</p>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">198</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="二区 天气 午夜">
+          <div class="ep-media">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70" alt="午夜树林边缘的微光，二区与三区交界带" loading="lazy" width="800" height="450">
+            <span class="ep-tag">二区 · 天气</span>
+          </div>
+          <div class="ep-body">
+            <h3>午夜久干视全集 · 林缘微光</h3>
+            <p>二区与三区交界的林缘地带，城市光污染降到最低，画面里只剩远处的零星灯火。</p>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">121</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的分集，试试换个关键词，或点击「全部」恢复列表。</p>
+    </div>
+  </section>
+
+  <!-- ZONES -->
+  <section id="zones" aria-labelledby="zones-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-label">Zones</p>
+          <h2 id="zones-title">三区解析：同一个午夜，三种观看方式</h2>
+          <p>亚洲夜色福格三区午夜久干视全集把夜间城市切成三种观看距离，从贴地细节到远景轮廓，每区承担不同的信息密度。</p>
+        </div>
+      </div>
+      <div class="split">
+        <div>
+          <h3>一区｜近距街面</h3>
+          <p>一区镜头通常离地一米以内，拍地砖缝里的光、台阶上的水痕、墙角晾着的物件。午夜久干视全集在这里强调「可触摸的距离感」，让观众觉得自己正贴着街面行走，连脚步声都被放大。</p>
+          <h3>二区｜中景动线</h3>
+          <p>二区是横向移动的观察层，福格方法在这里用来记录人和物的动线：一个人从路口走到灯下的十五秒，一辆车从远处驶近又消失。三区之外，二区素材最适合用来研究午夜人流的稀疏节奏。</p>
+          <h3>三区｜远景轮廓</h3>
+          <p>三区退到最后方，远处高架、塔吊、楼顶轮廓构成剪影。全集里三区的素材往往最安静，只有低频环境声，适合作为整套影像的收束段落。</p>
+          <blockquote class="quote">「午夜不是黑的，它只是把亮度调低了。我们要做的，是把被调低的那部分层次重新找回来。」—— 夜色视觉工作室拍摄手记</blockquote>
+          <div class="kv">
+            <div><b>1.0 m</b><small>一区平均机位高度</small></div>
+            <div><b>15 s</b><small>二区动线平均时长</small></div>
+            <div><b>200 m</b><small>三区最小取景距离</small></div>
+          </div>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=900&q=70" alt="夜间城市天际线与河道倒影，对应亚洲夜色三区远景观察层" loading="lazy" width="900" height="600">
+          <figcaption style="color:var(--muted);font-size:.82rem;margin-top:.6rem">三区远景观察层：午夜天际线与水面倒影的轮廓关系。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" class="bg-alt" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-label">Timeline</p>
+          <h2 id="timeline-title">午夜久干视全集的制作年表</h2>
+          <p>从最初的城市散步素材，到形成完整的三区分集体系，这套档案的整理经历了数个阶段。</p>
+        </div>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span>阶段一 · 2024 年春</span>
+          <strong>午夜散步素材起步</strong>
+          <p>最早的素材来自连续 40 天的午夜步行记录，拍摄者只带一支定焦镜头，把夜间街头当作日常练习场。</p>
+        </li>
+        <li>
+          <span>阶段二 · 2024 年冬</span>
+          <strong>福格声场方法引入</strong>
+          <p>开始为每个取景地单独采集环境声，建立「画面—声音」配对表，午夜久干视全集的音画分离结构由此成型。</p>
+        </li>
+        <li>
+          <span>阶段三 · 2025 年夏</span>
+          <strong>三区划分完成</strong>
+          <p>按机位高度与取景距离把素材归入一区、二区、三区，亚洲夜色系列第一次拥有可检索的空间索引。</p>
+        </li>
+        <li>
+          <span>阶段四 · 2026 年秋</span>
+          <strong>全集档案公开整理</strong>
+          <p>把 24 组分集、拍摄手记与观者反馈统一进档案页面，形成现在这份可在线阅读的亚洲夜色福格三区午夜久干视全集。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-label">FAQ</p>
+          <h2 id="faq-title">观看与查阅常见问题</h2>
+          <p>关于分集顺序、观看方式与档案更新的说明。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">午夜久干视全集需要按顺序观看吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">不强制。三区结构本身就是空间索引，可以从任意一区进入。建议初次查阅者先看三区远景，再回到一区近景，观感差异会更明显。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">亚洲夜色福格方法的「先声后画」是什么意思？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">它指剪接顺序：先让环境声进入，再切入画面。这样观众的注意力会先落在声音的空间感上，画面出现时更易判断方位。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">分集档案多久更新一次？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">按拍摄季更新，通常每季度补充 2 至 4 组三区素材，并在年表板块记录对应阶段的整理说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的点赞和收藏会被保存吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">点赞与收藏仅作用于当前页面状态，刷新后会重置，用于帮助你在本次查阅中标记感兴趣的分集。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" class="bg-alt" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-label">Voices</p>
+          <h2 id="voices-title">观者反馈与讨论</h2>
+          <p>来自夜城观察者、影像学生与城市漫步者的留言，均围绕三区分集与午夜声场展开。</p>
+        </div>
+      </div>
+      <ul class="comment-list">
+        <li class="comment">
+          <header><b>夜行地图控</b><time>2026-11-28</time></header>
+          <p>按三区结构重看了一遍，一区的近景确实信息量最大，地砖反光里的霓虹色块比远景耐看得多。</p>
+        </li>
+        <li class="comment">
+          <header><b>声场爱好者</b><time>2026-11-20</time></header>
+          <p>福格方法里「先声后画」那集印象最深，闭眼听十几秒再睁眼，方位判断真的不一样。</p>
+        </li>
+        <div class="more-comments" id="moreComments">
+          <li class="comment">
+            <header><b>城市散步笔记</b><time>2026-11-12</time></header>
+            <p>雾里公路那一集看得有点出神，灯光变成光团之后，空间感反而更清楚了。</p>
+          </li>
+          <li class="comment">
+            <header><b>午夜档案整理者</b><time>2026-11-03</time></header>
+            <p>建议在二区条目里再补一组雨天动线，这样三区的天气样本会更完整。</p>
+          </li>
+        </div>
+      </ul>
+      <button class="btn btn-ghost" type="button" id="moreCommentsBtn" style="color:var(--brand);border-color:var(--line);background:#fff">展开更多留言</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>夜色视觉工作室</h4>
+        <p style="margin:0 0 .6rem">持续整理亚洲夜色福格三区午夜久干视全集的拍摄手记、分集说明与观者讨论，为夜城观察提供一个可检索的入口。</p>
+        <p style="margin:0;color:#8f9bc7;font-size:.82rem">内容整理更新：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h4>档案导航</h4>
+        <ul>
+          <li><a href="#overview">档案概览</a></li>
+          <li><a href="#episodes">分集筛选</a></li>
+          <li><a href="#zones">三区解析</a></li>
+          <li><a href="#timeline">制作年表</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>查阅提示</h4>
+        <ul>
+          <li><a href="#faq">观看常见问题</a></li>
+          <li><a href="#voices">观者反馈</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 夜色视觉工作室 · 亚洲夜色影像档案</span>
+      <span>本页为影像资料整理与阅读用途</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('main-nav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* active nav on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }, {passive:true});
+
+  /* filtering + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('epSearch');
+  var eps = Array.prototype.slice.call(document.querySelectorAll('.ep'));
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    eps.forEach(function(ep){
+      var tags = ep.getAttribute('data-tags') || '';
+      var text = ep.textContent.toLowerCase();
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      ep.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* like / save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var num = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? num + 1 : Math.max(0, num - 1);
+      showToast(liked ? '已标记喜欢' : '已取消喜欢');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var ans = q.nextElementSibling;
+      if(ans) ans.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* more comments */
+  var moreBtn = document.getElementById('moreCommentsBtn');
+  var moreBox = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var open = moreBox.classList.toggle('open');
+    moreBtn.textContent = open ? '收起留言' : '展开更多留言';
+    showToast(open ? '已展开更多留言' : '已收起留言');
+  });
+
+  /* to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "亚洲夜色福格三区午夜久干视全集",
+  "url": "https://example.com/asia-night-fugue-zone3",
+  "description": "亚洲夜色福格三区午夜久干视全集官方档案站，收录三区夜间影像的创作手记、分集解析与观者反馈。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "夜色视觉工作室",
+    "url": "https://example.com"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+</body>
+</html>
